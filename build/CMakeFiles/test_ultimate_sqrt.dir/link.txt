@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/test_ultimate_sqrt.dir/test_ultimate_sqrt.cpp.o -o test_ultimate_sqrt  /usr/lib/x86_64-linux-gnu/libgtest.a 

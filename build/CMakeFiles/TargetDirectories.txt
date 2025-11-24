@@ -1,0 +1,3 @@
+/home/tamir/Рабочий стол/ооп c++/Ultimate_sqrt/build/CMakeFiles/test_ultimate_sqrt.dir
+/home/tamir/Рабочий стол/ооп c++/Ultimate_sqrt/build/CMakeFiles/edit_cache.dir
+/home/tamir/Рабочий стол/ооп c++/Ultimate_sqrt/build/CMakeFiles/rebuild_cache.dir
